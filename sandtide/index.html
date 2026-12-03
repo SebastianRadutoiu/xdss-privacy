@@ -19,9 +19,9 @@
 <body>
 <main>
 <h1>SandTide privacy policy</h1>
-<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 29 November 2026 (version 1.4.0: no ads)</p>
+<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 3 December 2026 (version 1.4.1: crash reports)</p>
 
-<p>SandTide is a sand-building game for Android (package <code>com.xdss.sandtide</code>): dig, pile and shape sand on a beach and watch the tide come in. This page explains what the app stores, what leaves your device and when, and what the Google Play services built into the app do. There are no ads, no account, no sign-in and no server of ours: the game keeps everything on your device.</p>
+<p>SandTide is a sand-building game for Android (package <code>com.xdss.sandtide</code>): dig, pile and shape sand on a beach and watch the tide come in. This page explains what the app stores, what leaves your device and when, and what the Google Play services built into the app do. There are no ads, no account, no sign-in and no server of ours: the game keeps everything on your device. The one thing it sends on its own is a crash report when something goes wrong (Firebase Crashlytics, below).</p>
 
 <h2>What the app stores on your device</h2>
 <ul>
@@ -39,14 +39,15 @@
   <li><strong>Feedback:</strong> About SandTide &gt; Send feedback opens your email app with a message to us, with the game's version in the subject. If you send it, we receive your email address and what you wrote, and use them only to answer you and to improve the game.</li>
 </ul>
 
-<h2>Google Play services in the app</h2>
+<h2>Google services in the app</h2>
 <p><strong>Google Play Billing.</strong> Premium is a one-time purchase handled entirely by Google Play. The app only learns whether you own Premium; it never sees your payment details. Google keeps the record of your purchase. <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>.</p>
 <p><strong>Google Play In-App Review.</strong> After you have played for a while, the app may ask Google Play to show its rating card (at most once per version), and Settings &gt; Rate SandTide opens the game's page on Google Play. Ratings and reviews go to Google Play under your Google account; the app does not see them. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<p>The app has no ads, no analytics and no crash reporting of its own, and the game engine's (Unity's) online services are turned off. If you let Android share usage and diagnostics data, Google Play may show us crash reports for SandTide (the phone model, the Android version and where in the game it failed), without your name or account.</p>
+<p><strong>Firebase Crashlytics.</strong> From version 1.4.1, when the game crashes or runs into an error, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (where in the game's code it happened, the game's version, the phone model and Android version, free memory and storage, and whether the game was on screen) and a random Crashlytics installation ID that is used only to count how many installations a crash affects. It never contains your beaches, your photos, anything you type or name, and no name, email address or account; text and file paths are removed from error messages before they are sent. Crash reports are not used for advertising. Crash reporting is part of the game and has no setting to turn it off. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<p>The app has no ads and no analytics, and the game engine's (Unity's) online services are turned off. If you let Android share usage and diagnostics data, Google Play may also show us crash reports for SandTide (the phone model, the Android version and where in the game it failed), without your name or account.</p>
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Internet and network state:</strong> to check your Premium purchase with Google Play and to show Google Play's rating card. The game itself works offline.</li>
+  <li><strong>Internet and network state:</strong> to check your Premium purchase with Google Play, to show Google Play's rating card and to send crash reports. The game itself works offline.</li>
   <li><strong>Google Play billing:</strong> to buy Premium.</li>
   <li><strong>Vibration:</strong> for haptic feedback while building; turn it off in Settings &gt; Vibration.</li>
 </ul>
