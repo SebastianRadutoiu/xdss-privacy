@@ -26,12 +26,13 @@
 <main>
 <h1>CodePeek privacy policy</h1>
 <p class="muted">CodePeek is a QR code and barcode scanner and code maker, published by XDSS (package <code>com.xdss.qrscan</code>).<br>
-Effective date: 12 November 2026.</p>
+Effective date: 3 December 2026.</p>
 
 <div class="card">
 <p><strong>In short:</strong> camera images and the pictures you pick are read on your phone and are never uploaded. What you scan, your history and the codes you create stay on your phone. CodePeek has no account and no server of its own.
 The free version shows ads from Google AdMob, which collects device and usage data as described below.
 CodePeek also uses Google Analytics for Firebase for anonymous usage statistics, only with your consent where it is required, and you can turn it off in Settings. These statistics never include what you scan, type or create.
+It uses Firebase Crashlytics for crash reports, which you can turn off with the same switch.
 Premium (a one-time purchase through Google Play) removes all ads.</p>
 </div>
 
@@ -53,11 +54,12 @@ Premium (a one-time purchase through Google Play) removes all ads.</p>
   <li><strong>Google Mobile Ads (AdMob)</strong>, free version only. To show and measure ads, the Google Mobile Ads SDK collects data such as your device's advertising ID, device information (model, OS version, language), app interactions with ads, IP address (from which an approximate location can be derived), and crash and performance diagnostics of the SDK. Depending on your consent choice, ads can be personalised or non-personalised. Ads appear on the result, history and create screens, never on the camera screen.
     See <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</li>
   <li><strong>Google Analytics for Firebase</strong> (usage statistics, free and Premium). See the next section.</li>
+  <li><strong>Firebase Crashlytics</strong> (crash reports, free and Premium). See "Crash reports" below.</li>
   <li><strong>Google User Messaging Platform</strong> shows the consent form where required (for example in the EEA, UK and Switzerland) and stores your choice on the device. The same choice applies to ads and to usage statistics.</li>
   <li><strong>Google Play Billing</strong> handles the Premium purchase. Payment is processed entirely by Google Play; CodePeek never sees your payment details. The app only receives whether you own Premium.</li>
   <li><strong>Google ML Kit barcode scanning</strong> is the on-device scanning model. It runs inside the app and does not send your images or scan results anywhere.</li>
 </ul>
-<p>CodePeek uses no crash-reporting service and never asks for your location, contacts, calendar, phone or storage permissions.</p>
+<p>CodePeek never asks for your location, contacts, calendar, phone or storage permissions.</p>
 
 <h2>Usage statistics (Google Analytics for Firebase)</h2>
 <p>To learn how CodePeek is used (for example how often codes are scanned with the camera, from an image or in batch mode, how often codes are saved or shared from Create, which screens are opened, how often the Premium screen, purchases and the rewarded trial are used, and ad revenue), CodePeek uses Google Analytics for Firebase.
@@ -66,10 +68,14 @@ It never records the content or even the type of a code you scan, and nothing yo
 <p>Usage statistics follow the same consent as ads: nothing is sent until your consent choice is known, and in regions that require consent they are collected only if you agree to storing and accessing information on your device.
 You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>; this also clears the app's analytics identifier. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
+<h2>Crash reports (Firebase Crashlytics)</h2>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you scan, type or create in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>Your choices</h2>
 <ul>
   <li><strong>Consent:</strong> where required by law you are asked before any ad is requested and before usage statistics are sent. You can change your choice at any time in CodePeek under Settings &gt; Privacy &gt; Privacy choices.</li>
-  <li><strong>Usage statistics:</strong> turn them off at any time in Settings &gt; Privacy &gt; Usage statistics.</li>
+  <li><strong>Usage statistics and crash reports:</strong> turn them off at any time in Settings &gt; Privacy &gt; Usage statistics.</li>
   <li><strong>History:</strong> turn it off in Settings &gt; History, delete single scans, or clear all history.</li>
   <li><strong>Advertising ID:</strong> you can reset or delete it in your phone's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
   <li><strong>No ads:</strong> CodePeek Premium removes all ads; for Premium users the app requests no ads.</li>
@@ -80,7 +86,7 @@ You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage st
 <ul>
   <li><strong>Camera</strong>: to scan codes live. Asked when you first open the scan screen; images are processed on your device and never uploaded.</li>
   <li><strong>Vibrate</strong>: for the short vibration when a code is found (you can turn it off).</li>
-  <li><strong>Internet and network state</strong>: for ads, usage statistics, the consent form and Google Play purchases. Scanning itself needs no connection.</li>
+  <li><strong>Internet and network state</strong>: for ads, usage statistics, crash reports, the consent form and Google Play purchases. Scanning itself needs no connection.</li>
   <li><strong>Advertising ID and ad services</strong> (added by the Google Mobile Ads SDK): for ads in the free version and, with your consent, ad measurement.</li>
   <li><strong>Google Play billing</strong>: for the Premium purchase.</li>
   <li><strong>Wake lock, foreground service and install referrer</strong> (added by Google libraries the ads and analytics SDKs use for their own background work and install measurement).</li>
