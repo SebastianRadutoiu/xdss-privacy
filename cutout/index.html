@@ -21,7 +21,7 @@
 <body>
 <main>
 <h1>Cutlight privacy policy</h1>
-<p class="muted">Publisher: XDSS · Effective date: 17 November 2026</p>
+<p class="muted">Publisher: XDSS · Effective date: 3 December 2026</p>
 
 <p>Cutlight is a photo editor. It cuts out subjects, changes backgrounds, blurs backgrounds by depth and erases objects with AI models that run <strong>on your phone</strong>. Your photos are never uploaded. This page explains what the app stores, what the Google services inside it collect, and the choices you have.</p>
 
@@ -42,6 +42,10 @@
 <h2>Usage statistics (Google Analytics for Firebase)</h2>
 <p>Cutlight sends anonymous usage statistics to Google Analytics for Firebase: which screens and tools are used, whether an AI step succeeded and roughly how long it took (in coarse buckets), exports by format, and ad and purchase events, with device information and an app instance identifier. It never sends your photos, anything you type, file names, colours or positions you choose, or anything you create. Statistics follow your consent choice, and you can turn them off in <strong>Settings → Usage statistics</strong>.</p>
 
+<h2>Crash reports (Firebase Crashlytics)</h2>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). If the crash happens in the app's native code (for example the on-device AI engine), the report also includes a minidump: a technical snapshot of the crashed program's threads at that moment, which can contain small fragments of the app's working memory. Crash reports are never used to collect your photos or anything you type or create, they contain no name, email address or account, and they are not used for advertising.</p>
+<p>Crash reporting is on by default and does not depend on your ad consent choice. No crash reports are sent for users who may be under 16 (see below). You can turn it off at any time in <strong>Settings → Privacy → Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>Purchases (Google Play Billing)</h2>
 <p>Premium is a one-time purchase handled entirely by Google Play. Cutlight receives only the purchase status (to unlock Premium); it never sees your payment details. See the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>. Premium removes all ads.</p>
 
@@ -50,7 +54,7 @@
 
 <h2>Permissions</h2>
 <ul>
-  <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: ads, the consent form, usage statistics and purchases. Editing works offline.</li>
+  <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: ads, the consent form, usage statistics, crash reports and purchases. Editing works offline.</li>
   <li><code>AD_ID</code> and the Android ad services permissions: added by the Google Mobile Ads SDK to read the advertising ID and the privacy-preserving ad APIs.</li>
   <li><code>BILLING</code>: Google Play purchases.</li>
   <li><code>WRITE_EXTERNAL_STORAGE</code>: only on Android 8 and 9, to save exports to the gallery.</li>
@@ -59,10 +63,10 @@
 <p>Cutlight does not request camera, microphone, contacts, location or read access to your photo library: photos are chosen with the system Photo Picker or taken with your camera app.</p>
 
 <h2>Your year of birth, teens and children</h2>
-<p>Cutlight is made for people aged 13 and over and is not directed at children under 13. The first time you open the app it asks for your year of birth. Only the year is stored, on your phone (it is not sent anywhere and is not included in backups), and it is used only to choose how ads and usage statistics work:</p>
+<p>Cutlight is made for people aged 13 and over and is not directed at children under 13. The first time you open the app it asks for your year of birth. Only the year is stored, on your phone (it is not sent anywhere and is not included in backups), and it is used only to choose how ads, usage statistics and crash reports work:</p>
 <ul>
-  <li>If you may be under 16, Cutlight treats you as a child: ads are requested with Google's child protections (no advertising ID, no personalised ads or remarketing, only ads rated for general audiences), and no usage statistics are sent.</li>
-  <li>Otherwise ads and usage statistics work as described above.</li>
+  <li>If you may be under 16, Cutlight treats you as a child: ads are requested with Google's child protections (no advertising ID, no personalised ads or remarketing, only ads rated for general audiences), and no usage statistics or crash reports are sent.</li>
+  <li>Otherwise ads, usage statistics and crash reports work as described above.</li>
 </ul>
 <p>If you believe a child under 13 has used Cutlight and data was collected, contact us and we will help remove it.</p>
 

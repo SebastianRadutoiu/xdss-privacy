@@ -20,9 +20,9 @@
 <body>
 <main>
 <h1>Jamaway privacy policy</h1>
-<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 14 November 2026</p>
+<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 3 December 2026</p>
 
-<p>Jamaway is a traffic puzzle game for Android (package <code>com.xdss.traffic</code>). This page explains what the app stores, what the services built into it collect, and the choices you have. There is no account, no sign-in and no server of ours: the game keeps your progress on your device.</p>
+<p>Jamaway is a traffic puzzle game for Android (package <code>com.xdss.traffic</code>). This page explains what the app stores, what the services built into it collect (ads, consent, Google Analytics for Firebase, Firebase Crashlytics for crash reports, and Google Play Billing), and the choices you have. There is no account, no sign-in and no server of ours: the game keeps your progress on your device.</p>
 
 <h2>What the app stores on your device</h2>
 <ul>
@@ -39,17 +39,21 @@
 <p><strong>Google Analytics for Firebase.</strong> If you allow it in the consent form and keep "Usage statistics" on in Settings, the app sends anonymous usage events: which screens are opened, level started and finished (level number or mode, duration, bumps, hints), hints used, ads shown, and purchases. These are predefined values only; nothing you type or create is ever sent. Firebase also uses an app instance identifier and device information. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 <p><strong>Google Play Billing.</strong> Premium is a one-time purchase handled entirely by Google Play. The app only learns whether you own Premium; it never sees your payment details. <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>.</p>
 
+<h2>Crash reports (Firebase Crashlytics)</h2>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter in the game, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>Your choices</h2>
 <ul>
   <li><strong>Privacy choices:</strong> Settings &gt; Privacy choices reopens the consent form, where you can change or withdraw consent (shown where the law requires it).</li>
-  <li><strong>Usage statistics:</strong> Settings &gt; Usage statistics turns analytics off at any time and resets the analytics data on your device.</li>
+  <li><strong>Usage statistics:</strong> Settings &gt; Privacy &gt; Usage statistics turns analytics and crash reports off at any time, resets the analytics data on your device and deletes crash reports not yet sent.</li>
   <li><strong>Advertising ID:</strong> you can reset or delete it in your device's settings (Settings &gt; Privacy &gt; Ads on most devices).</li>
   <li><strong>No ads:</strong> Premium removes all ads; with Premium, the ads SDK is not started at all.</li>
 </ul>
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Internet and network state:</strong> to load ads, check your Premium purchase with Google Play, and send usage statistics if you allowed them. The game itself works offline.</li>
+  <li><strong>Internet and network state:</strong> to load ads, check your Premium purchase with Google Play, and send usage statistics and crash reports if you allowed them. The game itself works offline.</li>
   <li><strong>Advertising ID</strong> (<code>AD_ID</code>): used by the ads SDK as described above.</li>
   <li><strong>Google Play billing:</strong> to buy Premium.</li>
   <li><strong>Vibration:</strong> for the short haptic feedback when you tap, bump or clear a level (turn it off in Settings &gt; Haptics).</li>
