@@ -26,12 +26,13 @@
 <main>
 <h1>Rillo privacy policy</h1>
 <p class="muted">Rillo is a drink log with reminders, published by XDSS (package <code>com.xdss.hydration</code>).<br>
-Effective date: 11 November 2026.</p>
+Effective date: 3 December 2026.</p>
 
 <div class="card">
 <p><strong>In short:</strong> your drink log, goals and settings stay on your phone. Rillo has no account and no server of its own.
 The free version shows ads from Google AdMob, which collects device and usage data as described below.
 Rillo also uses Google Analytics for Firebase for anonymous usage statistics, only with your consent where it is required, and you can turn it off in Settings.
+When the app crashes, it sends a technical crash report to Firebase Crashlytics so we can fix the problem; the same Settings switch turns that off.
 Premium (a one-time purchase through Google Play) removes all ads.</p>
 </div>
 
@@ -52,10 +53,11 @@ If you choose "Export CSV", Rillo writes a file to the place you pick; what happ
   <li><strong>Google Mobile Ads (AdMob)</strong>, free version only. To show and measure ads, the Google Mobile Ads SDK collects data such as your device's advertising ID, device information (model, OS version, language), app interactions with ads, IP address (from which an approximate location can be derived), and crash and performance diagnostics of the SDK. Depending on your consent choice, ads can be personalised or non-personalised.
     See <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</li>
   <li><strong>Google Analytics for Firebase</strong> (usage statistics, free and Premium). See the next section.</li>
+  <li><strong>Firebase Crashlytics</strong> (crash reports, free and Premium). See "Crash reports" below.</li>
   <li><strong>Google User Messaging Platform</strong> shows the consent form where required (for example in the EEA and UK) and stores your choice on the device. The same choice applies to ads and to usage statistics.</li>
   <li><strong>Google Play Billing</strong> handles the Premium purchase. Payment is processed entirely by Google Play; Rillo never sees your payment details. The app only receives whether you own Premium.</li>
 </ul>
-<p>Rillo uses no crash-reporting service and no location tracking of its own.</p>
+<p>Rillo uses no location tracking of its own.</p>
 
 <h2>Usage statistics (Google Analytics for Firebase)</h2>
 <p>To learn how Rillo is used (for example how often drinks are logged and whether from the app, a reminder or the widget, which screens are opened, whether reminders are turned on, how often the Premium screen, purchases and the rewarded trial are used, and ad revenue), Rillo uses Google Analytics for Firebase.
@@ -64,10 +66,14 @@ It never records the amounts you log, your goal, cup names or anything else you 
 <p>Usage statistics follow the same consent as ads: nothing is sent until your consent choice is known, and in regions that require consent they are collected only if you agree to storing and accessing information on your device.
 You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
+<h2>Crash reports (Firebase Crashlytics)</h2>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter in your drink log or elsewhere in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
 <h2>Your choices</h2>
 <ul>
   <li><strong>Consent:</strong> where required by law you are asked before any ad is requested and before usage statistics are sent. You can change your choice at any time in Rillo under Settings &gt; Privacy &gt; Privacy choices.</li>
-  <li><strong>Usage statistics:</strong> turn them off at any time in Settings &gt; Privacy &gt; Usage statistics.</li>
+  <li><strong>Usage statistics and crash reports:</strong> turn them off at any time in Settings &gt; Privacy &gt; Usage statistics.</li>
   <li><strong>Advertising ID:</strong> you can reset or delete it in your phone's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
   <li><strong>No ads:</strong> Rillo Premium removes all ads; Premium users' devices don't load the ads SDK.</li>
   <li><strong>Notifications:</strong> reminders are off until you turn them on, and you can turn them off in Rillo or in Android settings.</li>
@@ -77,7 +83,7 @@ You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage st
 <ul>
   <li><strong>Notifications</strong> (Android 13+): to show the drink reminders you turn on. Asked only when you tap "Turn on".</li>
   <li><strong>Run at startup</strong> (receive boot completed): to set your next reminder again after the phone restarts.</li>
-  <li><strong>Internet and network state</strong>: for ads, usage statistics, the consent form and Google Play purchases.</li>
+  <li><strong>Internet and network state</strong>: for ads, usage statistics, crash reports, the consent form and Google Play purchases.</li>
   <li><strong>Advertising ID and ad services</strong> (added by the Google Mobile Ads SDK): for ads in the free version.</li>
   <li><strong>Google Play billing</strong>: for the Premium purchase.</li>
   <li><strong>Wake lock and foreground service</strong> (added by Google libraries the ads and analytics SDKs use for their background work).</li>
