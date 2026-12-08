@@ -24,24 +24,27 @@
 <body>
 <main>
 <h1>Stillgrid Privacy Policy</h1>
-<p class="meta">App: Stillgrid (Sudoku), package <code>com.xdss.sudoku</code> · Publisher: XDSS · Effective date: 3 December 2026</p>
+<p class="meta">App: Stillgrid (Sudoku) for Android and iPhone, Android package and iPhone bundle ID <code>com.xdss.sudoku</code> · Publisher: XDSS · Effective date: 8 December 2026<br>
+This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
-<p>Stillgrid is an offline Sudoku game. You don't need an account, and the app has no server of its own. This page explains what data the app keeps on your device and what the third-party services it uses (Google AdMob for ads, Google Analytics for Firebase for usage statistics, Firebase Crashlytics for crash reports, Google's consent tool, and Google Play for the Premium purchase) collect.</p>
+<p>Stillgrid is an offline Sudoku game. You don't need an account, and the app has no server of its own. This page explains what data the app keeps on your device and what the third-party services it uses (Google AdMob for ads, Google Analytics for Firebase for usage statistics, Firebase Crashlytics for crash reports, Google's consent tool, and Google Play or the App Store for the Premium purchase) collect. On iPhone, the free version asks once whether it may use your device's advertising identifier; if you decline, ads are simply not personalized.</p>
 
 <h2>Data the app keeps on your device</h2>
 <ul>
   <li>The game in progress (board, notes, timer, undo history) so you can continue exactly where you stopped.</li>
   <li>Finished games: difficulty, time, mistakes, hints used, date. These power your statistics.</li>
   <li>Your settings (theme, highlights, mistake checking and similar).</li>
-  <li>Whether you own Premium (a cached copy of what Google Play reports), your last consent answer and your Usage statistics choice.</li>
+  <li>Whether you own Premium (a cached copy of what Google Play or the App Store reports), your last consent answer and your Usage statistics choice.</li>
 </ul>
-<p>This data stays on your device. The app does not send it to us or to anyone else. If Android's backup is turned on for your Google account, Android may include the app's settings and statistics in your device backup, which Google stores under your account.</p>
+<p>This data stays on your device. The app does not send it to us or to anyone else.</p>
+<p><strong>Backups on Android:</strong> if Android's backup is turned on for your Google account, Android may include the app's settings and statistics in your device backup, which Google stores under your account. Premium status and your consent answer are not backed up.</p>
+<p><strong>Backups on iPhone:</strong> the game in progress, your finished games, your settings (including the Usage statistics choice) and your consent answer are part of your iPhone's own backup (iCloud Backup or a backup to your computer, if you use one), so they come back when you restore a backup to a new iPhone. These backups are made and stored by Apple under your Apple Account; XDSS never receives them. Premium status is kept out of backups on purpose (it is restored from the App Store).</p>
 
 <h2>Ads (Google AdMob)</h2>
 <p>The free version shows ads: a banner on the home screen, an ad box on the statistics screen, an occasional full-screen ad after you finish or abandon a puzzle, and an optional video ad you can choose to watch for an extra hint. Ads never appear on the game board screen.</p>
 <p>Ads are provided by Google AdMob. To show and measure ads, the Google Mobile Ads SDK collects and shares with Google:</p>
 <ul>
-  <li>your device's advertising ID (and app set ID),</li>
+  <li>your device's advertising ID: on Android, the Android advertising ID (and app set ID); on iPhone, the IDFA only if you allow tracking, and otherwise an app-specific vendor identifier,</li>
   <li>device and app information (device model, OS version, app version, language, screen size),</li>
   <li>approximate location derived from your IP address,</li>
   <li>ad interaction data (which ads were shown and tapped) and crash/diagnostic data from the SDK.</li>
@@ -53,20 +56,22 @@
 <p>Analytics follows the same consent as ads: nothing is collected until your consent choice is known, and in regions that require consent it is collected only if you agree to storing and accessing information on your device. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Crash reports (Firebase Crashlytics)</h2>
-<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter on the board or elsewhere in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android or iOS version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter on the board or elsewhere in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
 <p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Consent and your choices</h2>
 <ul>
   <li>In the European Economic Area, the UK and Switzerland, the app asks for your consent with Google's User Messaging Platform before any ad is requested. You can change your choice at any time in <strong>Settings &gt; Privacy choices</strong> (shown when your region requires it).</li>
-  <li>You can reset or delete your advertising ID in your device's Android settings (Settings &gt; Privacy &gt; Ads), or opt out of ad personalization there.</li>
+  <li><strong>Advertising ID on Android:</strong> you can reset or delete your advertising ID in your device's Android settings (Settings &gt; Privacy &gt; Ads), or opt out of ad personalization there.</li>
+  <li><strong>Tracking on iPhone:</strong> after the consent form, the free version asks once (App Tracking Transparency) whether it may use your device's advertising identifier (IDFA). If you choose &ldquo;Ask App Not to Track&rdquo;, the IDFA is never shared and ads are not personalized with it. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+  <li><strong>Usage statistics and crash reports:</strong> turn them off at any time in Settings &gt; Privacy &gt; Usage statistics.</li>
   <li><strong>Premium</strong> removes all ads. Premium users' devices never start the ads SDK.</li>
 </ul>
 
-<h2>Purchases (Google Play)</h2>
-<p>Premium is a one-time purchase handled entirely by Google Play. The app never sees your payment details; it only receives a confirmation from Google Play that you own Premium. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase automatically: the product, its price and currency, never your payment details.</p>
+<h2>Purchases (Google Play and the App Store)</h2>
+<p>Premium is a one-time purchase handled entirely by Google Play Billing on Android and by Apple In-App Purchase (the App Store) on iPhone. The app never sees your payment details; it only receives a confirmation from the store that you own Premium. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a> and <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase from Google Play or the App Store automatically: the product, its price and currency, never your payment details.</p>
 
-<h2>Permissions</h2>
+<h2>Permissions on Android</h2>
 <table>
   <tr><th>Permission</th><th>Why</th></tr>
   <tr><td>Internet, network state</td><td>Loading ads and talking to Google Play for the Premium purchase. The game itself works offline.</td></tr>
@@ -74,16 +79,23 @@
   <tr><td>Google Play billing</td><td>The one-time Premium purchase.</td></tr>
   <tr><td>Wake lock, foreground service</td><td>Declared by Google libraries the ads SDK uses for background work; the app itself runs nothing in the background.</td></tr>
 </table>
-<p>The app does not request location, contacts, camera, microphone, storage or notification permissions.</p>
+<p>On Android, the app does not request location, contacts, camera, microphone, storage or notification permissions.</p>
+
+<h2>Permissions on iPhone</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Tracking (App Tracking Transparency)</td><td>Use the advertising identifier for ads in the free version, only if you allow it.</td></tr>
+</table>
+<p>On iPhone, the app asks for no other permission: no notifications, location, contacts, camera, microphone or photos. It uses no background modes.</p>
 
 <h2>Children</h2>
 <p>Stillgrid is not directed at children under 13 (or the minimum age in your country), and we do not knowingly collect their data.</p>
 
 <h2>Keeping and deleting data</h2>
-<p>Data on your device stays until you delete it. Uninstalling the app, or clearing its storage in Android settings, removes everything the app stored. Data collected by Google for ads and purchases is kept under Google's own policies; you can manage it at <a href="https://myaccount.google.com/">myaccount.google.com</a>.</p>
+<p>Data on your device stays until you delete it. On Android, uninstalling the app or clearing its storage in Android settings removes everything the app stored. On iPhone, deleting the app removes everything it stored on the device (an iPhone backup you made earlier keeps its own copy until that backup is deleted). A Premium purchase stays with your Google account or Apple Account and is restored from the store. Data collected by Google for ads is kept under Google's own policies; you can manage it at <a href="https://myaccount.google.com/">myaccount.google.com</a>.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, we'll update this page and its effective date, and mention notable changes in the app's release notes.</p>
+<p>If this policy changes, we'll update this page and its effective date, and mention notable changes in the app's release notes on Google Play and the App Store.</p>
 
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:contact@xdss.net">contact@xdss.net</a></p>

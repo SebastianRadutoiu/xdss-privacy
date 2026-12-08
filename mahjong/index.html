@@ -22,7 +22,8 @@
 <body>
 <main>
 <h1>Plumstone Privacy Policy</h1>
-<p class="muted">Plumstone (mahjong solitaire for Android, package com.xdss.mahjong) by XDSS. Effective 3 December 2026.</p>
+<p class="muted">Plumstone (mahjong solitaire for Android and iPhone, Android package and iPhone bundle ID com.xdss.mahjong) by XDSS. Effective 8 December 2026.<br>
+This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
 <p>Plumstone is a single-player puzzle game. It has no accounts, no sign-in and no server of its own, and it never asks you to type personal information. This page explains what the app keeps on your phone and what the Google services inside it collect.</p>
 
@@ -30,34 +31,37 @@
 <ul>
   <li>Your game progress: journey levels, stars, daily challenge results and streaks, statistics, and the board you are playing.</li>
   <li>Your settings: sound, haptics, themes, tile faces and similar choices.</li>
-  <li>Whether you bought Premium, and your ad consent answer.</li>
+  <li>Whether you bought Premium, your ad consent answer and your Usage statistics choice.</li>
 </ul>
-<p>This data stays on your device. If Android backup is turned on for your phone, your progress and settings may be included in your own Google device backup, which Google stores for you; your Premium status and consent answer are excluded from backups. We (XDSS) never receive any of it.</p>
+<p>This data stays on your device. We (XDSS) never receive any of it.</p>
+<p><strong>Backups on Android:</strong> if Android backup is turned on for your phone, your progress and settings may be included in your own Google device backup, which Google stores for you; your Premium status and consent answer are excluded from backups (Premium is restored from Google Play).</p>
+<p><strong>Backups on iPhone:</strong> your progress, settings, consent answer and Usage statistics choice are part of your iPhone&rsquo;s own backup (iCloud Backup or a backup to your computer, if you use one), so they come back when you restore a backup to a new iPhone. These backups are made and stored by Apple under your Apple Account. Your Premium status is kept out of backups (it is restored from the App Store).</p>
 
 <h2>Third-party services</h2>
 <table>
   <tr><th>Service</th><th>What it does and collects</th></tr>
-  <tr><td>Google Mobile Ads (AdMob)</td><td>Shows ads to players without Premium. It can collect the advertising ID, device information (model, OS version, language), app interactions with ads, and an approximate location derived from the IP address, to show, measure and limit ads and prevent fraud. In the EEA, UK and Switzerland ads are personalised only if you agree. <a href="https://policies.google.com/technologies/ads">How Google uses data in ads</a>.</td></tr>
+  <tr><td>Google Mobile Ads (AdMob)</td><td>Shows ads to players without Premium. It can collect the advertising ID (on iPhone, the IDFA, only if you allow tracking, and otherwise an app-specific vendor identifier), device information (model, OS version, language), app interactions with ads, and an approximate location derived from the IP address, to show, measure and limit ads and prevent fraud. In the EEA, UK and Switzerland ads are personalised only if you agree. <a href="https://policies.google.com/technologies/ads">How Google uses data in ads</a>.</td></tr>
   <tr><td>Google User Messaging Platform</td><td>Shows the consent form where the law requires it and stores your choice on the device. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</td></tr>
-  <tr><td>Google Analytics for Firebase</td><td>Usage statistics: which screens are opened and game events such as a level started or finished, hints used or a purchase made, plus device information and app-instance identifiers. Events never contain anything you created or typed (the app has no text input). It only runs after the consent form allows analytics, and you can turn it off at any time in Settings &gt; Privacy &gt; Usage statistics, which also resets the analytics data on your device. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase automatically: the product, its price and currency, never your payment details.</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>Usage statistics: which screens are opened and game events such as a level started or finished, hints used or a purchase made, plus device information and app-instance identifiers. Events never contain anything you created or typed (the app has no text input). It only runs after the consent form allows analytics, and you can turn it off at any time in Settings &gt; Privacy &gt; Usage statistics, which also resets the analytics data on your device. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase from Google Play or the App Store automatically: the product, its price and currency, never your payment details.</td></tr>
   <tr><td>Firebase Crashlytics</td><td>Crash reports: the technical details of a crash, used only to find and fix it. See <a href="#crash-reports">Crash reports</a> below.</td></tr>
-  <tr><td>Google Play Billing</td><td>Handles the one-time Premium purchase. Payment happens entirely in Google Play; the app only learns whether you own Premium and never sees your payment details. <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>.</td></tr>
+  <tr><td>Google Play Billing (Android) and Apple In-App Purchase (iPhone)</td><td>Handles the one-time Premium purchase. Payment happens entirely in Google Play or the App Store; the app only learns whether you own Premium and never sees your payment details. <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</td></tr>
 </table>
 <p>Data sent to these services travels encrypted (HTTPS). We do not sell personal data.</p>
 
 <h2 id="crash-reports">Crash reports (Firebase Crashlytics)</h2>
-<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains your boards, moves or progress, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android or iOS version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains your boards, moves or progress, and no name, email address or account. Crash reports are not used for advertising.</p>
 <p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Your choices</h2>
 <ul>
   <li><strong>Privacy choices:</strong> where the consent form applies, Settings &gt; Privacy choices lets you change your ad consent at any time.</li>
   <li><strong>Usage statistics:</strong> Settings &gt; Privacy &gt; Usage statistics turns analytics and crash reports off.</li>
-  <li><strong>Advertising ID:</strong> you can reset or delete it in your phone's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
+  <li><strong>Advertising ID on Android:</strong> you can reset or delete it in your phone's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
+  <li><strong>Tracking on iPhone:</strong> after the consent form, Plumstone asks once (App Tracking Transparency) whether it may use your device&rsquo;s advertising identifier (IDFA). If you choose &ldquo;Ask App Not to Track&rdquo;, the IDFA is never shared and ads are not personalised with it. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
   <li><strong>Premium</strong> removes all ads; Google Mobile Ads is then not started at all.</li>
 </ul>
 
-<h2>Permissions</h2>
+<h2>Permissions on Android</h2>
 <ul>
   <li><strong>Internet and network state:</strong> to load ads, send usage statistics and crash reports, and talk to Google Play for purchases.</li>
   <li><strong>Billing:</strong> for the Premium purchase through Google Play.</li>
@@ -65,11 +69,17 @@
 </ul>
 <p>The app does not ask for location, contacts, camera, microphone, storage or notifications.</p>
 
+<h2>Permissions on iPhone</h2>
+<ul>
+  <li><strong>Tracking</strong> (App Tracking Transparency): to use the advertising identifier for ads without Premium, only if you allow it.</li>
+</ul>
+<p>On iPhone the app asks for nothing else: no location, contacts, camera, microphone, photos or notifications.</p>
+
 <h2>Children</h2>
 <p>Plumstone is not directed at children under 13 (or the minimum age in your country), and we do not knowingly collect their data.</p>
 
 <h2>Keeping and deleting data</h2>
-<p>Uninstalling the app, or clearing its data in Android settings, deletes everything it stored on your device. Data held by Google services is kept and deleted under Google's own policies linked above (crash reports: 90 days); for analytics you can also turn off Usage statistics, which resets the analytics data on the device.</p>
+<p>Uninstalling the app or clearing its data in Android settings, or deleting the app on iPhone, deletes everything it stored on your device (an iPhone backup you made earlier keeps its own copy until that backup is deleted). Data held by Google services is kept and deleted under Google's own policies linked above (crash reports: 90 days); for analytics you can also turn off Usage statistics, which resets the analytics data on the device.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version is published at this address with a new effective date, and important changes are mentioned in the app's release notes.</p>

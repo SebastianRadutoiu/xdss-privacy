@@ -28,27 +28,29 @@
 <body>
 <main>
   <h1>Ripe Focus – Privacy Policy</h1>
-  <p class="meta">Publisher: XDSS · App: Ripe Focus (Android, <code>com.xdss.focustimer</code>) · Effective date: 3 December 2026</p>
+  <p class="meta">Publisher: XDSS · App: Ripe Focus for Android and iPhone (Android package and iPhone bundle ID <code>com.xdss.focustimer</code>) · Effective date: 8 December 2026<br>
+  This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
-  <p>Ripe Focus is a Pomodoro focus timer. This policy explains what data the app handles, where it goes, and the choices you have. In short: your timer settings and focus history stay on your device. The app has no account and no server of its own. The free version shows ads from Google AdMob, and Google collects some data to show them. With your consent, the app also sends anonymous usage statistics to Google Analytics for Firebase. When the app crashes, it sends a crash report to Firebase Crashlytics (on by default, independent of your ad consent choice). You can turn both off in Settings.</p>
+  <p>Ripe Focus is a Pomodoro focus timer. This policy explains what data the app handles, where it goes, and the choices you have. In short: your timer settings and focus history stay on your device. The app has no account and no server of its own. The free version shows ads from Google AdMob, and Google collects some data to show them. With your consent, the app also sends anonymous usage statistics to Google Analytics for Firebase. When the app crashes, it sends a crash report to Firebase Crashlytics (on by default, independent of your ad consent choice). You can turn both off in Settings. Premium (a one-time purchase through Google Play or the App Store) removes all ads. On iPhone, the free version asks once whether it may use your device’s advertising identifier; if you decline, ads are simply not personalised.</p>
 
   <h2>Data the app stores on your device</h2>
   <ul>
     <li><strong>Settings</strong>: phase durations, sessions before a long break, and the auto-start, sound, vibration and keep-screen-on choices.</li>
     <li><strong>Timer state</strong>: the current phase, when it ends, and your progress through the cycle.</li>
     <li><strong>Focus history</strong>: for each completed focus session, the time it ended, its length and the calendar day. Statistics, streaks and the CSV export are built from this.</li>
-    <li><strong>Purchase and trial status</strong>: whether Premium is unlocked (a cached copy of what Google Play reports) and when a rewarded Advanced stats trial ends.</li>
+    <li><strong>Purchase and trial status</strong>: whether Premium is unlocked (a cached copy of what Google Play or the App Store reports) and when a rewarded Advanced stats trial ends.</li>
     <li><strong>Consent status</strong>: whether ads may be requested and which usage-statistics consent you gave, remembered from the last answer of Google’s consent tool so the app can start quickly (Google’s consent tool also stores your choices on the device).</li>
     <li><strong>Usage statistics setting</strong>: whether the <em>Usage statistics</em> switch is on.</li>
   </ul>
   <p>This data never leaves your device through the app. We (XDSS) do not receive it.</p>
-  <p><strong>Android backup.</strong> If Android backup is turned on, Android may include your settings and focus history in your device backup, which is stored in your Google account. Timer state, purchase/trial status and the ad consent status are excluded on purpose. You control backup in your device settings.</p>
-  <p><strong>CSV export.</strong> When you tap “Export CSV”, the app writes your focus history to a file in its private cache and opens the Android share sheet. The file goes only where you choose to send it.</p>
+  <p><strong>Backups on Android.</strong> If Android backup is turned on, Android may include your settings and focus history in your device backup, which is stored in your Google account. Timer state, purchase/trial status and the ad consent status are excluded on purpose. You control backup in your device settings.</p>
+  <p><strong>Backups on iPhone.</strong> Your settings, timer state, focus history, consent status and Usage statistics setting are part of your iPhone’s own backup (iCloud Backup or a backup to your computer, if you use one), so they come back when you restore a backup to a new iPhone. These backups are made and stored by Apple under your Apple Account; XDSS never receives them. Premium status and the rewarded trial are kept out of backups on purpose (Premium is restored from the App Store).</p>
+  <p><strong>CSV export.</strong> When you tap “Export CSV”, the app writes your focus history to a temporary file in its private storage and opens the share sheet (Android or iPhone). The file goes only where you choose to send it.</p>
 
   <h2>Advertising (free version)</h2>
   <p>The free version shows banner ads and, only if you choose to watch one, a rewarded video ad that unlocks Advanced stats for 24 hours. Ads are provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). To serve and measure ads and prevent fraud, Google may collect:</p>
   <ul>
-    <li>your device’s advertising ID (and, on newer Android versions, data via Android’s Privacy Sandbox ad services);</li>
+    <li>your device’s advertising ID: on Android, the Android advertising ID (and, on newer Android versions, data via Android’s Privacy Sandbox ad services); on iPhone, the IDFA only if you allow tracking, and otherwise an app-specific vendor identifier;</li>
     <li>device and app information (such as model, operating system version, language and app version);</li>
     <li>approximate location derived from your IP address;</li>
     <li>ad interactions (impressions, clicks) and diagnostic information.</li>
@@ -57,27 +59,29 @@
   <p>If you buy <strong>Premium</strong>, the app stops showing ads and does not start the Google Mobile Ads SDK at all.</p>
 
   <h2>Usage statistics (Google Analytics for Firebase)</h2>
-  <p>To learn how the app is used (for example how many focus sessions are completed, which screens are opened, how often the Premium screen, purchases and the rewarded ad are used, and ad revenue), the app uses <strong>Google Analytics for Firebase</strong>. It sends app interactions with predefined, coarse values only (for example “focus_completed”, the name of a screen, or where the Premium screen was opened from), plus device information (such as model, operating system version, language and app version), an app instance identifier, approximate location derived from your IP address and, where allowed, the advertising ID. It never sends your settings, the times or lengths of your focus sessions, your focus history or anything else you create in the app. There are no user accounts or user IDs. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase automatically: the product, its price and currency, never your payment details.</p>
+  <p>To learn how the app is used (for example how many focus sessions are completed, which screens are opened, how often the Premium screen, purchases and the rewarded ad are used, and ad revenue), the app uses <strong>Google Analytics for Firebase</strong>. It sends app interactions with predefined, coarse values only (for example “focus_completed”, the name of a screen, or where the Premium screen was opened from), plus device information (such as model, operating system version, language and app version), an app instance identifier, approximate location derived from your IP address and, where allowed, the advertising ID. It never sends your settings, the times or lengths of your focus sessions, your focus history or anything else you create in the app. There are no user accounts or user IDs. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase from Google Play or the App Store automatically: the product, its price and currency, never your payment details.</p>
   <p>Analytics follows the same consent as ads: nothing is collected until your consent choice is known, and in regions that require consent it is collected only if you agree to storing and accessing information on your device. Premium users are asked the same consent question, because analytics also applies to them. You can turn it off at any time in <strong>Settings › Privacy › Usage statistics</strong>; turning it off also deletes the analytics identifier stored on your device. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
   <h2>Crash reports (Firebase Crashlytics)</h2>
-  <p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter or create in the app (your settings, focus sessions or focus history), and no name, email address or account. Crash reports are not used for advertising.</p>
+  <p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android or iOS version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter or create in the app (your settings, focus sessions or focus history), and no name, email address or account. Crash reports are not used for advertising.</p>
   <p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings › Privacy › Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
   <h2>Consent and your choices</h2>
   <ul>
     <li><strong>Consent (EEA, UK and Switzerland).</strong> Where required, the app shows a consent form from Google’s User Messaging Platform before any ad is requested or any usage statistics are collected. You can accept, decline, or manage your choices. Ads are only requested once Google’s consent tool says the app may do so.</li>
     <li><strong>Change your mind.</strong> When the privacy options form applies to you, Settings shows a <em>Privacy choices</em> row that reopens it.</li>
-    <li><strong>Advertising ID.</strong> You can reset or delete your advertising ID in Android Settings (Security &amp; privacy / Privacy › Ads, or Google › Ads, depending on your device).</li>
+    <li><strong>Advertising ID on Android.</strong> You can reset or delete your advertising ID in Android Settings (Security &amp; privacy / Privacy › Ads, or Google › Ads, depending on your device).</li>
+    <li><strong>Tracking on iPhone.</strong> After the consent form, the free version asks once (App Tracking Transparency) whether it may use your device’s advertising identifier (IDFA). If you choose “Ask App Not to Track”, the IDFA is never shared and ads are not personalised with it. You can change this at any time in iOS Settings › Privacy &amp; Security › Tracking.</li>
     <li><strong>Usage statistics.</strong> Turn off <em>Settings › Privacy › Usage statistics</em> to stop analytics and crash reports completely.</li>
     <li><strong>Remove ads.</strong> A one-time Premium purchase removes all ads.</li>
+    <li><strong>Notifications.</strong> The app notifies you only about the timer. You can turn notifications off in Android settings or in iOS Settings › Notifications › Ripe Focus; the timer keeps working on screen.</li>
   </ul>
   <p>Google’s consent tool is described at <a href="https://support.google.com/admob/answer/10113207">support.google.com/admob/answer/10113207</a>.</p>
 
   <h2>Purchases</h2>
-  <p>Premium is a one-time purchase made through <strong>Google Play Billing</strong>. Google Play handles the payment. The app never sees your payment details; it only learns from Google Play whether Premium is owned, so it can unlock it and restore it on a new install. See the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
+  <p>Premium is a one-time purchase made through <strong>Google Play Billing</strong> on Android and <strong>Apple In-App Purchase</strong> (the App Store) on iPhone. Google Play or Apple handles the payment. The app never sees your payment details; it only learns from the store whether Premium is owned, so it can unlock it and restore it on a new install. See the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a> and <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
 
-  <h2>Permissions</h2>
+  <h2>Permissions on Android</h2>
   <table>
     <tr><th>Permission</th><th>Why</th></tr>
     <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Show the running timer and tell you when a phase ends. Optional; the timer works without it.</td></tr>
@@ -88,19 +92,27 @@
     <tr><td>Advertising ID and ad services (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>), <code>WAKE_LOCK</code></td><td>Added by the Google Mobile Ads SDK to serve and measure ads.</td></tr>
     <tr><td>Billing (<code>com.android.vending.BILLING</code>)</td><td>Buy and restore the Premium unlock through Google Play.</td></tr>
   </table>
-  <p>The app does not request location, contacts, camera, microphone or storage permissions. Besides Google Analytics for Firebase and Firebase Crashlytics, described above, it contains no analytics or crash-reporting SDK.</p>
+
+  <h2>Permissions on iPhone</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Notifications (alerts and sounds)</td><td>Tell you when a phase ends, with a sound if Sound is on. Asked the first time you start the timer. Optional; the timer works without it.</td></tr>
+    <tr><td>Tracking (App Tracking Transparency)</td><td>Use the advertising identifier for ads in the free version, only if you allow it.</td></tr>
+  </table>
+  <p>The iPhone version has no ongoing timer notification with Pause, Resume and Skip buttons and no exact alarms: instead, the app hands the coming phase ends to iOS in advance as scheduled notifications, and the haptic for Vibration plays when a phase ends while the app is open. It does not use background location, background audio or any other background mode.</p>
+  <p>Neither version requests location, contacts, camera, microphone, photos or storage permissions. Besides Google Analytics for Firebase and Firebase Crashlytics, described above, the app contains no analytics or crash-reporting SDK.</p>
 
   <h2>Children</h2>
   <p>Ripe Focus is not directed at children under 13 (or the minimum age in your country), and we do not knowingly collect data from them.</p>
 
   <h2>Keeping and deleting your data</h2>
-  <p>Everything the app stores stays on your device until you delete it. Clearing the app’s storage (Android Settings › Apps › Ripe Focus › Storage › Clear storage) or uninstalling the app deletes your settings, focus history and trial status. A Premium purchase stays with your Google account and is restored automatically. Data collected by Google for ads and usage statistics is governed by Google’s policies linked above; Google Analytics keeps event data for a limited retention period (2 months by default).</p>
+  <p>Everything the app stores stays on your device until you delete it. On Android, clearing the app’s storage (Android Settings › Apps › Ripe Focus › Storage › Clear storage) or uninstalling the app deletes your settings, focus history and trial status. On iPhone, deleting the app deletes everything it stored on the device (an iPhone backup you made earlier keeps its own copy until that backup is deleted). A Premium purchase stays with your Google account or Apple Account and is restored from the store. Data collected by Google for ads and usage statistics is governed by Google’s policies linked above; Google Analytics keeps event data for a limited retention period (2 months by default).</p>
 
   <h2>Security</h2>
-  <p>Data stays in the app’s private storage, which other apps cannot read. Communication with Google’s ad, analytics, consent and billing services uses encrypted connections (HTTPS/TLS).</p>
+  <p>Data stays in the app’s private storage, which other apps cannot read. Communication with Google’s ad, analytics, consent and billing services and with the App Store uses encrypted connections (HTTPS/TLS).</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this policy changes, we will update this page and its effective date, and describe significant changes in the app’s release notes on Google Play.</p>
+  <p>If this policy changes, we will update this page and its effective date, and describe significant changes in the app’s release notes on Google Play and the App Store.</p>
 
   <h2>Contact</h2>
   <p>Questions or requests: <a href="mailto:contact@xdss.net">contact@xdss.net</a> (XDSS).</p>

@@ -19,9 +19,9 @@
 <body>
 <main>
 <h1>Diadem privacy policy</h1>
-<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 3 December 2026</p>
+<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 8 December 2026</p>
 
-<p>Diadem is a logic puzzle game for Android (package <code>com.xdss.crowns</code>): place one crown in every row, column and region. This page explains what the app stores, what the services built into it collect, and the choices you have. There is no account, no sign-in and no server of ours: the game keeps your progress on your device.</p>
+<p>Diadem is a logic puzzle game for Android and iPhone (Android package and iPhone bundle ID <code>com.xdss.crowns</code>): place one crown in every row, column and region. This page explains what the app stores, what the services built into it collect, and the choices you have. There is no account, no sign-in and no server of ours: the game keeps your progress on your device. This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
 <h2>What the app stores on your device</h2>
 <ul>
@@ -30,28 +30,31 @@
   <li>Settings: auto-mark, error highlighting, timer, stronger patterns, sounds, haptics, board theme, dark mode, the free hints used today and hints earned from ads, and whether you finished the tutorial.</li>
   <li>Your Premium purchase state and your answer to the consent form, so the app does not ask again on every start.</li>
 </ul>
-<p>This data stays on your device. Progress and settings can be included in Android's own device backup (Google's backup service, if you have it turned on); the purchase state and the consent answer are excluded from backup. We do not receive any of it.</p>
+<p>This data stays on your device. We do not receive any of it.</p>
+<p><strong>Backups on Android:</strong> progress and settings can be included in Android's own device backup (Google's backup service, if you have it turned on); the purchase state and the consent answer are excluded from backup.</p>
+<p><strong>Backups on iPhone:</strong> your progress, puzzles in progress, settings, your consent answer and your Usage statistics choice are part of your iPhone's own backup (iCloud Backup or a backup to your computer, if you use one), so they come back when you restore a backup to a new iPhone. These backups are made and stored by Apple under your Apple Account; XDSS never receives them. The Premium purchase state is kept out of backups (Premium is restored from the App Store), and so is the app's cache of generated puzzles.</p>
 
 <h2>Services in the app and what they collect</h2>
-<p><strong>Google Mobile Ads (AdMob).</strong> Free players see ads: a banner on the home screen, a 300x250 ad on the level list, statistics and result screens, an occasional full-screen ad between puzzles (never during a puzzle, and at most one every three puzzles), and an optional ad you can choose to watch for an extra hint. There are no ads on the puzzle board. To show and measure ads, the Google Mobile Ads SDK collects device and usage data such as the advertising ID, IP address (from which an approximate location can be derived), device model, app interactions with ads and diagnostic data. Depending on your consent, ads can be personalised or non-personalised. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps that use its services</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Google Mobile Ads (AdMob).</strong> Free players see ads: a banner on the home screen, a 300x250 ad on the level list, statistics and result screens, an occasional full-screen ad between puzzles (never during a puzzle, and at most one every three puzzles), and an optional ad you can choose to watch for an extra hint. There are no ads on the puzzle board. To show and measure ads, the Google Mobile Ads SDK collects device and usage data such as the advertising ID (on iPhone, the IDFA only if you allow tracking, and otherwise an app-specific vendor identifier), IP address (from which an approximate location can be derived), device model, app interactions with ads and diagnostic data. Depending on your consent, ads can be personalised or non-personalised. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps that use its services</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <p><strong>Google User Messaging Platform (UMP).</strong> Where the law requires it (for example in the EEA and the UK), the app shows Google's consent form before personalised ads or analytics are used. Your choice is stored on your device.</p>
-<p><strong>Google Analytics for Firebase.</strong> If you allow it in the consent form and keep "Usage statistics" on in Settings, the app sends anonymous usage events: which screens are opened, puzzle started and finished (level number or mode, grid size, difficulty, duration, hints and mistakes), hints used, the tutorial finished, the theme chosen, ads shown, and purchases. These are predefined values only; your moves and boards are never sent. Firebase also uses an app instance identifier and device information. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase automatically: the product, its price and currency, never your payment details.</p>
+<p><strong>Google Analytics for Firebase.</strong> If you allow it in the consent form and keep "Usage statistics" on in Settings, the app sends anonymous usage events: which screens are opened, puzzle started and finished (level number or mode, grid size, difficulty, duration, hints and mistakes), hints used, the tutorial finished, the theme chosen, ads shown, and purchases. These are predefined values only; your moves and boards are never sent. Firebase also uses an app instance identifier and device information. <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase from Google Play or the App Store automatically: the product, its price and currency, never your payment details.</p>
 <p><strong>Firebase Crashlytics for crash reports.</strong> If the app crashes, it sends a technical crash report so we can fix the problem; see "Crash reports" below.</p>
-<p><strong>Google Play Billing.</strong> Premium is a one-time purchase handled entirely by Google Play. The app only learns whether you own Premium; it never sees your payment details. <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a>.</p>
+<p><strong>Google Play Billing and Apple In-App Purchase.</strong> Premium is a one-time purchase handled entirely by Google Play on Android and by the App Store on iPhone. The app only learns whether you own Premium; it never sees your payment details. <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments privacy notice</a> · <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
 
 <h2>Crash reports (Firebase Crashlytics)</h2>
-<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter on the board, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android or iOS version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you enter on the board, and no name, email address or account. Crash reports are not used for advertising.</p>
 <p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Your choices</h2>
 <ul>
   <li><strong>Privacy choices:</strong> Settings &gt; Privacy choices reopens the consent form, where you can change or withdraw consent (shown where the law requires it).</li>
   <li><strong>Usage statistics:</strong> Settings &gt; Privacy &gt; Usage statistics turns analytics and crash reports off at any time and resets the analytics data on your device.</li>
-  <li><strong>Advertising ID:</strong> you can reset or delete it in your device's settings (Settings &gt; Privacy &gt; Ads on most devices).</li>
+  <li><strong>Advertising ID on Android:</strong> you can reset or delete it in your device's settings (Settings &gt; Privacy &gt; Ads on most devices).</li>
+  <li><strong>Tracking on iPhone:</strong> after the consent form, Diadem asks once (App Tracking Transparency) whether it may use your device's advertising identifier (IDFA). If you choose "Ask App Not to Track", the IDFA is never shared and ads are not personalised with it. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
   <li><strong>No ads:</strong> Premium removes all ads; with Premium, the ads SDK is not started at all.</li>
 </ul>
 
-<h2>Permissions</h2>
+<h2>Permissions on Android</h2>
 <ul>
   <li><strong>Internet and network state:</strong> to load ads, check your Premium purchase with Google Play, and send usage statistics if you allowed them. The game itself works offline.</li>
   <li><strong>Advertising ID</strong> (<code>AD_ID</code>): used by the ads SDK as described above.</li>
@@ -59,14 +62,20 @@
 </ul>
 <p>Haptic feedback uses the system's touch feedback and needs no permission; turn it off in Settings &gt; Haptics. The app does not request your location, contacts, camera, microphone, photos or files.</p>
 
+<h2>Permissions on iPhone</h2>
+<ul>
+  <li><strong>Tracking</strong> (App Tracking Transparency): to use the advertising identifier for ads in the free version, only if you allow it.</li>
+</ul>
+<p>The iPhone version asks for no other permission: no location, contacts, camera, microphone, photos or notifications. Haptic feedback needs no permission; turn it off in Settings &gt; Haptics.</p>
+
 <h2>Children</h2>
 <p>Diadem is a puzzle game for a general audience and is not directed at children under 13 (or the minimum age in your country). We do not knowingly collect personal information from children.</p>
 
 <h2>Keeping and deleting data</h2>
-<p>Everything the app stores is on your device. Clearing the app's data or uninstalling it deletes it. Data collected by Google's services is kept and deleted according to Google's policies linked above; you can also reset your advertising ID and withdraw consent at any time.</p>
+<p>Everything the app stores is on your device. Clearing the app's data or uninstalling it on Android, or deleting the app on iPhone, deletes it (an iPhone backup you made earlier keeps its own copy until that backup is deleted). Data collected by Google's services is kept and deleted according to Google's policies linked above; you can also reset your advertising ID and withdraw consent at any time.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, we update this page and its effective date; important changes are also mentioned in the app's release notes on Google Play.</p>
+<p>If this policy changes, we update this page and its effective date; important changes are also mentioned in the app's release notes on Google Play and the App Store.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:contact@xdss.net">contact@xdss.net</a>.</p>

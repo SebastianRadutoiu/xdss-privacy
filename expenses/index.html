@@ -23,10 +23,11 @@
 <body>
 <main>
   <h1>Pennywren Privacy Policy</h1>
-  <p class="meta">Publisher: XDSS &middot; App: Pennywren (com.xdss.expenses) &middot; Effective date: 3 December 2026</p>
+  <p class="meta">Publisher: XDSS &middot; App: Pennywren for Android and iPhone (Android package and iPhone bundle ID com.xdss.expenses) &middot; Effective date: 8 December 2026<br>
+  This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
   <div class="card">
-    <p><strong>In short:</strong> the expenses, incomes, categories and budgets you enter stay on your device. Pennywren has no account, no server and no bank connection. The free version shows ads from Google AdMob, which collects some device data as described below. Premium removes ads. With your consent, usage statistics (which screens are opened and which features are used, never what you type) are sent to Google Analytics for Firebase, and Firebase Crashlytics is used for crash reports (technical details of a crash, never your entries); you can switch both off in Settings.</p>
+    <p><strong>In short:</strong> the expenses, incomes, categories and budgets you enter stay on your device. Pennywren has no account, no server and no bank connection. The free version shows ads from Google AdMob, which collects some device data as described below. Premium (a one-time purchase through Google Play or the App Store) removes ads. On iPhone, Pennywren asks once whether it may use your device&rsquo;s advertising identifier; if you decline, ads are simply not personalised. With your consent, usage statistics (which screens are opened and which features are used, never what you type) are sent to Google Analytics for Firebase, and Firebase Crashlytics is used for crash reports (technical details of a crash, never your entries); you can switch both off in Settings.</p>
   </div>
 
   <h2>1. Data the app stores</h2>
@@ -34,16 +35,19 @@
   <ul>
     <li>Your entries: amount, expense or income, category, date and optional note.</li>
     <li>Your categories, the overall monthly budget and any per-category budgets.</li>
-    <li>Settings: your chosen currency, whether you own Premium (cached so the app works offline), the end time of a 24-hour Reports trial, the last consent result for ads, and whether <em>Usage statistics</em> is on.</li>
+    <li>Settings: your chosen currency, whether you own Premium (a cached copy of what Google Play or the App Store reports, so the app works offline), the end time of a 24-hour Reports trial, the last consent result for ads, and whether <em>Usage statistics</em> is on.</li>
   </ul>
-  <p>This data is not sent to us or to anyone else, and it is never included in usage statistics. App data is excluded from Android cloud backup and device-to-device transfer. If you use <em>Export CSV</em> (Premium), the app creates a file and hands it to the app you choose in the Android share sheet; what happens to it then is up to you and that app.</p>
+  <p>This data is not sent to us or to anyone else, and it is never included in usage statistics.</p>
+  <p><strong>Backups on Android:</strong> app data is excluded from Android cloud backup and device-to-device transfer.</p>
+  <p><strong>Backups on iPhone:</strong> your entries, categories, budgets, settings (currency and your <em>Usage statistics</em> choice) and your consent answer are part of your iPhone&rsquo;s own backup (iCloud Backup or a backup to your computer, if you use one), so they come back when you restore a backup to a new iPhone. These backups are made and stored by Apple under your Apple Account; XDSS never receives them. Premium status and the Reports trial are kept out of backups (Premium is restored from the App Store).</p>
+  <p>If you use <em>Export CSV</em> (Premium), the app creates a file and hands it to the app you choose in the share sheet (on Android or iPhone); what happens to it then is up to you and that app. On iPhone the file is written to the app&rsquo;s temporary folder, which is not backed up.</p>
 
   <h2>2. Third-party services</h2>
   <table>
     <tr><th>Service</th><th>What it does and what it collects</th></tr>
     <tr>
       <td>Google Mobile Ads (AdMob)</td>
-      <td>Shows banner, rectangle and optional rewarded ads in the free version. Google may collect the advertising ID, device and app information (model, OS, app version, language), IP address (from which an approximate location can be derived), ad interactions and diagnostics, and may use them for advertising, measurement, fraud prevention and analytics. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</td>
+      <td>Shows banner, rectangle and optional rewarded ads in the free version. Google may collect the advertising ID (on iPhone, the IDFA, only if you allow tracking, and otherwise an app-specific vendor identifier), device and app information (model, OS, app version, language), IP address (from which an approximate location can be derived), ad interactions and diagnostics, and may use them for advertising, measurement, fraud prevention and analytics. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</td>
     </tr>
     <tr>
       <td>Google User Messaging Platform</td>
@@ -51,29 +55,30 @@
     </tr>
     <tr>
       <td>Google Analytics for Firebase</td>
-      <td>Usage statistics that help us see which features are used and how the app earns, so we can improve it. It collects app interactions (screens opened; that an entry was added, without its amount, category, note or date; paywall views and purchase steps; rewarded-ad offers; the value of each ad impression), a random app-instance ID and device identifiers, device and app information (model, OS, app version, language), and an approximate location derived from the IP address. It runs only after you consent (where consent is required) and only while <em>Settings &gt; Privacy &gt; Usage statistics</em> is on; Consent Mode tells Google which consent you gave. Nothing you type or create in the app is sent. We do not set a user ID, and the data is not linked to your name or to Google Play. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</td>
+      <td>Usage statistics that help us see which features are used and how the app earns, so we can improve it. It collects app interactions (screens opened; that an entry was added, without its amount, category, note or date; paywall views and purchase steps; rewarded-ad offers; the value of each ad impression), a random app-instance ID and device identifiers, device and app information (model, OS, app version, language), and an approximate location derived from the IP address. It runs only after you consent (where consent is required) and only while <em>Settings &gt; Privacy &gt; Usage statistics</em> is on; Consent Mode tells Google which consent you gave. Nothing you type or create in the app is sent. We do not set a user ID, and the data is not linked to your name or to your Google Play or App Store account. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</td>
     </tr>
     <tr>
-      <td>Google Play Billing</td>
-      <td>Handles the one-time Premium purchase. Payment details go to Google Play; Pennywren only learns whether you own Premium. See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase automatically: the product, its price and currency, never your payment details.</td>
+      <td>Google Play Billing (Android) and Apple In-App Purchase (iPhone)</td>
+      <td>Handle the one-time Premium purchase. Payment details go to Google Play or Apple; Pennywren only learns whether you own Premium. See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase from Google Play or the App Store automatically: the product, its price and currency, never your payment details.</td>
     </tr>
   </table>
   <p>Pennywren uses no other analytics, crash-reporting or attribution SDK.</p>
 
   <h2>3. Crash reports (Firebase Crashlytics)</h2>
-  <p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains your entries (amounts, categories, notes) or anything else you enter in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
+  <p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android or iOS version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains your entries (amounts, categories, notes) or anything else you enter in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
   <p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
   <h2>4. Your choices</h2>
   <ul>
     <li><strong>Consent:</strong> where required you choose in the consent form at first launch; you can change it any time in <em>Settings &gt; Privacy choices</em>. If you do not consent, no usage statistics are collected.</li>
     <li><strong>Usage statistics:</strong> switch off <em>Settings &gt; Privacy &gt; Usage statistics</em> to stop Google Analytics for Firebase collection and Firebase Crashlytics crash reports entirely, wherever you are.</li>
-    <li><strong>Advertising ID:</strong> you can reset or delete it in your device settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads).</li>
+    <li><strong>Advertising ID on Android:</strong> you can reset or delete it in your device settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads).</li>
+    <li><strong>Tracking on iPhone:</strong> after the consent form, Pennywren asks once (App Tracking Transparency) whether it may use your device&rsquo;s advertising identifier (IDFA). If you choose &ldquo;Ask App Not to Track&rdquo;, the IDFA is never shared and ads are not personalised with it. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
     <li><strong>No ads:</strong> buying Premium removes all ads, and the ads SDK is then not started.</li>
     <li><strong>Rewarded ad:</strong> watching it is optional; it only unlocks Reports for 24 hours.</li>
   </ul>
 
-  <h2>5. Permissions</h2>
+  <h2>5. Permissions on Android</h2>
   <ul>
     <li><strong>Internet and network state:</strong> to load ads, send usage statistics and crash reports (if allowed) and talk to Google Play Billing. Your entries are never uploaded.</li>
     <li><strong>Advertising ID</strong> (declared by the Google Mobile Ads SDK): for ads, as described above.</li>
@@ -81,16 +86,22 @@
     <li>Other entries added by Google's libraries (wake lock, foreground service, Android ad services) are used by those libraries internally. Pennywren asks for no location, contacts, camera, microphone or storage permission.</li>
   </ul>
 
-  <h2>6. Children</h2>
+  <h2>6. Permissions on iPhone</h2>
+  <ul>
+    <li><strong>Tracking</strong> (App Tracking Transparency): to use the advertising identifier for ads in the free version, only if you allow it.</li>
+    <li>Pennywren on iPhone asks for no other permission: no location, contacts, camera, microphone, photos or notifications. Purchases and network access need no permission on iPhone.</li>
+  </ul>
+
+  <h2>7. Children</h2>
   <p>Pennywren is not directed at children under 13 (or the minimum age in your country) and is not designed for them.</p>
 
-  <h2>7. Keeping and deleting your data</h2>
-  <p>Your data stays until you delete entries in the app, clear the app's data in Android settings, or uninstall the app; any of these removes it from the device. We hold no copy, so we cannot restore it.</p>
+  <h2>8. Keeping and deleting your data</h2>
+  <p>Your data stays until you delete entries in the app, clear the app's data in Android settings, uninstall the app on Android, or delete the app on iPhone; clearing the data or removing the app removes it from the device (an iPhone backup you made earlier keeps its own copy until that backup is deleted). We hold no copy, so we cannot restore it.</p>
 
-  <h2>8. Changes</h2>
+  <h2>9. Changes</h2>
   <p>If this policy changes, the new version will be published at this address with a new effective date, and significant changes will be mentioned in the app's release notes.</p>
 
-  <h2>9. Contact</h2>
+  <h2>10. Contact</h2>
   <p>XDSS &middot; <a href="mailto:contact@xdss.net">contact@xdss.net</a></p>
 </main>
 </body>

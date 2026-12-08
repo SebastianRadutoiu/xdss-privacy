@@ -25,51 +25,54 @@
 <body>
 <main>
 <h1>CodePeek privacy policy</h1>
-<p class="muted">CodePeek is a QR code and barcode scanner and code maker, published by XDSS (package <code>com.xdss.qrscan</code>).<br>
-Effective date: 3 December 2026.</p>
+<p class="muted">CodePeek is a QR code and barcode scanner and code maker for Android and iPhone, published by XDSS (Android package and iPhone bundle ID <code>com.xdss.qrscan</code>).<br>
+Effective date: 8 December 2026. This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
 <div class="card">
 <p><strong>In short:</strong> camera images and the pictures you pick are read on your phone and are never uploaded. What you scan, your history and the codes you create stay on your phone. CodePeek has no account and no server of its own.
 The free version shows ads from Google AdMob, which collects device and usage data as described below.
 CodePeek also uses Google Analytics for Firebase for anonymous usage statistics, only with your consent where it is required, and you can turn it off in Settings. These statistics never include what you scan, type or create.
 It uses Firebase Crashlytics for crash reports, which you can turn off with the same switch.
-Premium (a one-time purchase through Google Play) removes all ads.</p>
+Premium (a one-time purchase through Google Play or the App Store) removes all ads. On iPhone, CodePeek asks once whether it may use your device&rsquo;s advertising identifier; if you decline, ads are simply not personalised.</p>
 </div>
 
 <h2>Camera and images</h2>
-<p>CodePeek uses the camera only to find and read QR codes and barcodes. Camera frames are analysed on your device by a scanning model that is built into the app; they are not saved and never leave your phone. The same is true for a picture you choose with the system photo picker: CodePeek can see only the picture you pick, reads the codes in it on your device, and does not keep or upload the picture. Scanning works without an internet connection.</p>
+<p>CodePeek uses the camera only to find and read QR codes and barcodes. Camera frames are analysed on your device, on Android by a scanning model that is built into the app and on iPhone by Apple&rsquo;s own code reader built into iOS; they are not saved and never leave your phone. The same is true for a picture you choose with the system photo picker: CodePeek can see only the picture you pick, reads the codes in it on your device (on iPhone with Apple&rsquo;s Vision framework), and does not upload the picture. On Android it does not keep the picture; on iPhone it reads a temporary copy in the app&rsquo;s temporary folder, which is deleted the next time the app starts. Scanning works without an internet connection.</p>
 
 <h2>What CodePeek stores on your device</h2>
 <ul>
   <li><strong>Scan history</strong> (if "Save scans to history" is on): the content of each code, its type and format, when and how it was scanned (camera, image or batch), and whether you marked it as a favorite. A code can contain personal information, for example a Wi-Fi password or a contact. You can turn history off, delete single scans or clear everything.</li>
   <li><strong>Settings</strong>: theme, vibration and sound, automatic copy, the history switch, the last type of code you created, your code style (colors, shapes, export size) and, if you add one, a copy of the logo image you chose for styled codes.</li>
-  <li><strong>Premium state</strong>: whether you have Premium or an active 24-hour styled-code trial (a cached copy of what Google Play reports).</li>
+  <li><strong>Premium state</strong>: whether you have Premium or an active 24-hour styled-code trial (a cached copy of what Google Play or the App Store reports).</li>
   <li><strong>Your consent answer</strong> (stored by Google's consent tool) and your Usage statistics choice.</li>
 </ul>
-<p>This data is kept only in the app's private storage on your device. It is not sent to us or to anyone else, and it is excluded from Android's cloud backup and device-to-device transfer.</p>
-<p>Some things leave the app only when you ask for it: saving a code you created puts an image into your Pictures folder; "Share" hands the text or image to the app you choose; "Export to CSV" (Premium) writes a file to the place you pick; and actions such as "Open link", "Add to contacts", "Add to calendar", "Connect" to a Wi-Fi network, "Call", "Write email" or "Search the web" pass the scanned content to the browser or app that handles it. CodePeek never opens a link by itself, and its link warnings are worked out on your device without contacting any server.</p>
+<p>This data is kept only in the app's private storage on your device. It is not sent to us or to anyone else.</p>
+<p><strong>Backups on Android:</strong> this data is excluded from Android's cloud backup and device-to-device transfer.</p>
+<p><strong>Backups on iPhone:</strong> your scan history, your settings (including your Usage statistics choice), the logo image for styled codes and your consent answer are part of your iPhone&rsquo;s own backup (iCloud Backup or a backup to your computer, if you use one), so they come back when you restore a backup to a new iPhone. These backups are made and stored by Apple under your Apple Account; XDSS never receives them. Premium status and the styled-code trial are kept out of backups (Premium is restored from the App Store). Temporary copies (pictures you pick, and codes and CSV files you share) are not backed up and are deleted the next time the app starts.</p>
+<p>Some things leave the app only when you ask for it: saving a code you created puts an image into your Pictures folder on Android, or into your Photos library on iPhone; "Share" hands the text or image to the app you choose; "Export to CSV" (Premium) writes a file to the place you pick on Android, and on iPhone opens the share sheet with the file, where you choose where it goes (for example Save to Files, Mail or AirDrop); and actions such as "Open link", "Call", "Write email" or "Search the web" (and, on Android, "Add to contacts", "Add to calendar" and "Connect" to a Wi-Fi network) pass the scanned content to the browser or app that handles it. CodePeek never opens a link by itself, and its link warnings are worked out on your device without contacting any server.</p>
+<p>On iPhone, "Add to contacts", "Add to calendar" and "Connect" to a Wi-Fi network are not available (Copy and Share are). A Wi-Fi password you copy on iPhone stays on that device (it is not passed to your other Apple devices through Universal Clipboard) and is removed from the clipboard after 10 minutes.</p>
 
 <h2>Third-party services</h2>
 <ul>
-  <li><strong>Google Mobile Ads (AdMob)</strong>, free version only. To show and measure ads, the Google Mobile Ads SDK collects data such as your device's advertising ID, device information (model, OS version, language), app interactions with ads, IP address (from which an approximate location can be derived), and crash and performance diagnostics of the SDK. Depending on your consent choice, ads can be personalised or non-personalised. Ads appear on the result, history and create screens, never on the camera screen.
+  <li><strong>Google Mobile Ads (AdMob)</strong>, free version only. To show and measure ads, the Google Mobile Ads SDK collects data such as your device's advertising ID (on iPhone, the IDFA, only if you allow tracking, and otherwise an app-specific vendor identifier), device information (model, OS version, language), app interactions with ads, IP address (from which an approximate location can be derived), and crash and performance diagnostics of the SDK. Depending on your consent choice, ads can be personalised or non-personalised. Ads appear on the result, history and create screens, never on the camera screen.
     See <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</li>
   <li><strong>Google Analytics for Firebase</strong> (usage statistics, free and Premium). See the next section.</li>
   <li><strong>Firebase Crashlytics</strong> (crash reports, free and Premium). See "Crash reports" below.</li>
   <li><strong>Google User Messaging Platform</strong> shows the consent form where required (for example in the EEA, UK and Switzerland) and stores your choice on the device. The same choice applies to ads and to usage statistics.</li>
-  <li><strong>Google Play Billing</strong> handles the Premium purchase. Payment is processed entirely by Google Play; CodePeek never sees your payment details. The app only receives whether you own Premium.</li>
-  <li><strong>Google ML Kit barcode scanning</strong> is the on-device scanning model. It runs inside the app and does not send your images or scan results anywhere.</li>
+  <li><strong>Google Play Billing</strong> (Android) and <strong>Apple In-App Purchase</strong> (iPhone) handle the Premium purchase. Payment is processed entirely by Google Play or Apple; CodePeek never sees your payment details. The app only receives whether you own Premium.</li>
+  <li><strong>Google ML Kit barcode scanning</strong> (Android) is the on-device scanning model. It runs inside the app and does not send your images or scan results anywhere. On iPhone, codes are read instead by Apple&rsquo;s frameworks built into iOS (AVFoundation for the camera, Vision for pictures), also entirely on the device.</li>
 </ul>
 <p>CodePeek never asks for your location, contacts, calendar, phone or storage permissions.</p>
 
 <h2>Usage statistics (Google Analytics for Firebase)</h2>
 <p>To learn how CodePeek is used (for example how often codes are scanned with the camera, from an image or in batch mode, how often codes are saved or shared from Create, which screens are opened, how often the Premium screen, purchases and the rewarded trial are used, and ad revenue), CodePeek uses Google Analytics for Firebase.
 It collects app interactions with predefined, coarse values only, plus device information (model, OS version, language), an app instance identifier, approximate location derived from the IP address and, where allowed, the advertising ID.
-It never records the content or even the type of a code you scan, and nothing you type, search for or create. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase automatically: the product, its price and currency, never your payment details.</p>
+It never records the content or even the type of a code you scan, and nothing you type, search for or create. While usage statistics are on, Google Analytics for Firebase also records a Premium purchase from Google Play or the App Store automatically: the product, its price and currency, never your payment details.</p>
 <p>Usage statistics follow the same consent as ads: nothing is sent until your consent choice is known, and in regions that require consent they are collected only if you agree to storing and accessing information on your device.
 You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>; this also clears the app's analytics identifier. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Crash reports (Firebase Crashlytics)</h2>
-<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you scan, type or create in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
+<p>When the app crashes, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the stack trace, the app version, the device model and Android or iOS version, free memory and storage, whether the app was in the foreground), a random Crashlytics installation ID that is used only to count how many installations a crash affects, and whether Premium is active. While usage statistics are on, a report can also include the last few usage events logged before the crash (the same predefined events described above). It never contains anything you scan, type or create in the app, and no name, email address or account. Crash reports are not used for advertising.</p>
 <p>Crash reporting is on by default and does not depend on your ad consent choice. You can turn it off at any time in <strong>Settings &gt; Privacy &gt; Usage statistics</strong>: the same switch turns off usage statistics and crash reports, and crash reports still waiting on your device are then deleted. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Your choices</h2>
@@ -77,12 +80,13 @@ You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage st
   <li><strong>Consent:</strong> where required by law you are asked before any ad is requested and before usage statistics are sent. You can change your choice at any time in CodePeek under Settings &gt; Privacy &gt; Privacy choices.</li>
   <li><strong>Usage statistics and crash reports:</strong> turn them off at any time in Settings &gt; Privacy &gt; Usage statistics.</li>
   <li><strong>History:</strong> turn it off in Settings &gt; History, delete single scans, or clear all history.</li>
-  <li><strong>Advertising ID:</strong> you can reset or delete it in your phone's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
+  <li><strong>Advertising ID on Android:</strong> you can reset or delete it in your phone's settings (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads, depending on the device).</li>
+  <li><strong>Tracking on iPhone:</strong> after the consent form, CodePeek asks once (App Tracking Transparency) whether it may use your device&rsquo;s advertising identifier (IDFA). If you choose &ldquo;Ask App Not to Track&rdquo;, the IDFA is never shared and ads are not personalised with it. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
   <li><strong>No ads:</strong> CodePeek Premium removes all ads; for Premium users the app requests no ads.</li>
   <li><strong>Camera:</strong> if you don't allow the camera, you can still scan pictures, use history and create codes.</li>
 </ul>
 
-<h2>Permissions</h2>
+<h2>Permissions on Android</h2>
 <ul>
   <li><strong>Camera</strong>: to scan codes live. Asked when you first open the scan screen; images are processed on your device and never uploaded.</li>
   <li><strong>Vibrate</strong>: for the short vibration when a code is found (you can turn it off).</li>
@@ -93,11 +97,19 @@ You can turn them off at any time in <strong>Settings &gt; Privacy &gt; Usage st
 </ul>
 <p>CodePeek does not ask for storage, location, contacts, calendar, phone, SMS or Wi-Fi permissions. Saving images and adding a Wi-Fi network use Android's own screens, where you confirm each step.</p>
 
+<h2>Permissions on iPhone</h2>
+<ul>
+  <li><strong>Camera</strong>: to scan codes live. Asked when you first open the scan screen; images are processed on your iPhone and never stored or sent.</li>
+  <li><strong>Photos, add only</strong>: to save the codes you create to your photo library. Asked the first time you save a code; CodePeek can add pictures but cannot see your library.</li>
+  <li><strong>Tracking</strong> (App Tracking Transparency): to use the advertising identifier for ads in the free version, only if you allow it.</li>
+</ul>
+<p>Picking a picture to scan needs no permission on iPhone: the system photo picker runs outside CodePeek and gives it only the picture you choose. The vibration when a code is found is a system haptic and needs no permission. CodePeek on iPhone does not ask for location, contacts, calendar or notifications.</p>
+
 <h2>Children</h2>
 <p>CodePeek is not directed at children under 13 (or the minimum age in your country) and we do not knowingly collect their data.</p>
 
 <h2>Keeping and deleting data</h2>
-<p>Your data stays on your device until you delete it. Deleting a scan removes it; "Clear history" removes all scans; clearing CodePeek's storage or uninstalling the app removes everything CodePeek stored. Images you saved to Pictures and files you exported stay where you put them until you delete them.
+<p>Your data stays on your device until you delete it. Deleting a scan removes it; "Clear history" removes all scans; clearing CodePeek's storage or uninstalling the app on Android, or deleting the app on iPhone, removes everything CodePeek stored on the device (an iPhone backup you made earlier keeps its own copy until that backup is deleted). Images you saved to Pictures or Photos and files you exported stay where you put them until you delete them.
 Data collected by Google's services is handled under Google's own retention policies linked above.</p>
 
 <h2>Changes</h2>
